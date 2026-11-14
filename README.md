@@ -48,6 +48,8 @@ Launcher sẽ sử dụng các file đã sao lưu để khôi phục phiên bả
 - Không tự ý xóa dữ liệu sao lưu của Launcher nếu chưa khôi phục bản gốc.
 - Không tắt Launcher trong lúc đang cài đặt hoặc khôi phục.
 - Chức năng cập nhật Việt hóa **không tự cập nhật file EXE của Launcher**. Khi có phiên bản Launcher mới, bạn cần tải lại từ GitHub Releases.
+- ## Thông tin về bản việt hóa
+  Bản Việt hóa được dịch bằng Ai ( Trí tuệ nhân tạo) các từ ngữ sẽ hơi khô khan và máy móc.
 
 ---
 ## Videos hướng dẫn
